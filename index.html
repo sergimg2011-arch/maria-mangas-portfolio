@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María Mangas — Diseño editorial y branding</title>
+    <meta name="description" content="María Mangas, diseñadora gráfica especializada en diseño editorial y branding. Descubre su propuesta visual para publicaciones e identidades de marca.">
+    <!-- Retirar noindex al publicar los trabajos definitivos y añadir og:url y og:image con el dominio real. -->
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#F5F0E6">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="María Mangas — Diseño editorial y branding">
+    <meta property="og:description" content="Primera propuesta de portfolio de María Mangas con proyectos ilustrativos.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fuentes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script defer src='estela.js'></script>
+    <script defer src='proyectos.js'></script>
+    <script defer src='navegacion.js'></script>
+</head>
+
+<body id="inicio-pagina">
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header>
+        <a href="#inicio" class="logo">María Mangas <span aria-hidden="true">✳</span></a>
+
+        <button id="boton-menu" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" aria-label="Principal">
+            <a href="#proyectos">Proyectos</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <span class='progreso' aria-hidden='true'></span>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <section id="inicio" class="hero" aria-labelledby="nombre">
+            <div class="hero-meta">
+                <span>Portfolio — Propuesta 01</span>
+                <span>(01)</span>
+            </div>
+
+            <div class="hero-contenido">
+                <div class="estela" aria-hidden="true"></div>
+                <h1 id="nombre"><span>María</span> <span>Mangas</span></h1>
+                <span class="hero-estrella" aria-hidden="true">✳</span>
+                <p>Diseño editorial<br>&amp; Branding</p>
+            </div>
+
+            <a class="hero-enlace" href="#proyectos">Explorar <span aria-hidden="true">↓</span></a>
+        </section>
+
+        <section id="proyectos" aria-labelledby="seleccion">
+            <div class="hero-meta"><h2 id="seleccion">Proyectos de ejemplo</h2><span>(02)</span></div>
+            <div class="barra-proyectos">
+                <div class="filtros" role="group" aria-label="Filtrar por categoría"></div>
+                <small id="cantidad" role="status"></small>
+            </div>
+            <div class="galeria"></div>
+            <template id="tarjeta">
+                <button class="tarjeta" type="button" aria-haspopup="dialog">
+                    <span class="obra"><img alt="" width="900" height="600" loading="lazy" decoding="async"></span>
+                    <span aria-hidden="true" class="flecha">↗</span>
+                    <strong></strong>
+                    <small></small>
+                </button>
+            </template>
+            <dialog id="ficha" aria-labelledby="titulo-ficha">
+                <form method="dialog"><button autofocus>Cerrar ×</button></form>
+                <img alt="">
+                <h3 id="titulo-ficha"></h3>
+                <small></small>
+                <p></p>
+            </dialog>
+        </section>
+
+        <section id="sobre-mi" aria-labelledby="sobre-titulo">
+            <div class="hero-meta">
+                <h2 id="sobre-titulo">Sobre mí</h2>
+                <span>(03)</span>
+            </div>
+            <div class="perfil">
+                <img class="retrato" src="imagenes/retrato-provisional.svg" alt="Retrato ilustrado provisional" width="600" height="720" loading="lazy">
+                <div>
+                    <p class="saludo">Hola, soy<br>María.<span aria-hidden="true"> ✳</span></p>
+                    <p>Soy diseñadora gráfica especializada en diseño editorial y branding.</p>
+                    <!-- Texto provisional para revisar con María. -->
+                    <p>Disfruto probando tipografías y dándole vueltas a una portada en buena compañía. Me río con facilidad, sobre todo cuando la idea que acaba en imprenta empezó como una broma.</p>
+                    <!-- Cuando esté disponible el PDF en la raíz, activar este enlace.
+                    <a href="cv-maria-mangas.pdf" download>Descargar CV ↓</a>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" aria-labelledby="contacto-titulo">
+            <div class="hero-meta"><h2 id="contacto-titulo">Contacto</h2><span>(04)</span></div>
+            <div class="invitacion">
+                <p>¿Hacemos algo<br>bonito? <span aria-hidden="true">✳</span></p>
+                <p>Tengo ganas de escuchar tu idea.</p>
+                <div id="escribir" hidden>
+                    <a id="correo"></a>
+                    <button id="copiar" type="button">Copiar correo</button>
+                    <div id="aviso" role="status"></div>
+                </div>
+            </div>
+            <div id="redes"></div>
+        </section>
+    </main>
+
+    <footer>
+        <small>© María Mangas <span id="anio">2026</span></small>
+        <a href="#inicio-pagina">Otra vuelta ↑</a>
+    </footer>
+    <script src="contacto.js"></script>
+</body>
+</html>
